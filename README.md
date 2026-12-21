@@ -7,7 +7,7 @@
 | `level-1/` | 20 | Sketch relations, extrudes, cuts, revolves, fillets, chamfers and patterns |
 | `level-2/` | 20 | Multi-feature parts, a step up from level 1 |
 | `level-3/` | 8 | More complex parts combining several feature types |
-| `level-4/` | 11 | The hardest set attempted so far |
+| `level-4/` | 11 | Advanced parts from the hardest problem set |
 | `tutorials/` | 9 | Parts built while following guided video tutorials |
 
 The practice problems come from the official SOLIDWORKS practice problem series (levels 1 to 4). Each part was modelled from the problem drawing. The problem sheets themselves belong to Dassault Systèmes, so they are not included here.
